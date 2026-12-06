@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="income_categories">
+        <item>@string/cat_salary</item>
+        <item>@string/cat_other</item>
+    </string-array>
+
+    <string-array name="expense_categories">
+        <item>@string/cat_food</item>
+        <item>@string/cat_transport</item>
+        <item>@string/cat_shopping</item>
+        <item>@string/cat_bills</item>
+        <item>@string/cat_entertainment</item>
+        <item>@string/cat_health</item>
+        <item>@string/cat_other</item>
+    </string-array>
+
+    <string-array name="all_categories">
+        <item>@string/cat_salary</item>
+        <item>@string/cat_food</item>
+        <item>@string/cat_transport</item>
+        <item>@string/cat_shopping</item>
+        <item>@string/cat_bills</item>
+        <item>@string/cat_entertainment</item>
+        <item>@string/cat_health</item>
+        <item>@string/cat_other</item>
+    </string-array>
+</resources>
